@@ -1,0 +1,17 @@
+﻿{
+  "profiles": {
+    "http": {
+      "commandName": "Project",
+      "launchBrowser": false,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "dotnetRunMessages":false,
+      "applicationUrl": "http://localhost:5255"
+    }
+  },
+  "$schema": "https://json.schemastore.org/launchsettings.json"
+}
+
+ 

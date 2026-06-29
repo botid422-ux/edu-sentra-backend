@@ -1,0 +1,466 @@
+[
+  {
+    "Country_Name": "Afghanistan",
+    "Currency": "AFN",
+    "Currency_Name": "Afghan Afghani",
+    "Symbol": "؋"
+  },
+  {
+    "Country_Name": "Albania",
+    "Currency": "ALL",
+    "Currency_Name": "Albanian Lek",
+    "Symbol": "Lek"
+  },
+  {
+    "Country_Name": "Algeria",
+    "Currency": "DZD",
+    "Currency_Name": "Algerian Dinar",
+    "Symbol": "دج"
+  },
+  {
+    "Country_Name": "Andorra",
+    "Currency": "EUR",
+    "Currency_Name": "Euro",
+    "Symbol": "€"
+  },
+  {
+    "Country_Name": "Angola",
+    "Currency": "AOA",
+    "Currency_Name": "Angolan Kwanza",
+    "Symbol": "Kz"
+  },
+  {
+    "Country_Name": "Argentina",
+    "Currency": "ARS",
+    "Currency_Name": "Argentine Peso",
+    "Symbol": "$"
+  },
+  {
+    "Country_Name": "Armenia",
+    "Currency": "AMD",
+    "Currency_Name": "Armenian Dram",
+    "Symbol": "֏"
+  },
+  {
+    "Country_Name": "Australia",
+    "Currency": "AUD",
+    "Currency_Name": "Australian Dollar",
+    "Symbol": "A$"
+  },
+  {
+    "Country_Name": "Austria",
+    "Currency": "EUR",
+    "Currency_Name": "Euro",
+    "Symbol": "€"
+  },
+  {
+    "Country_Name": "Azerbaijan",
+    "Currency": "AZN",
+    "Currency_Name": "Azerbaijani Manat",
+    "Symbol": "₼"
+  },
+  {
+    "Country_Name": "Bahamas",
+    "Currency": "BSD",
+    "Currency_Name": "Bahamian Dollar",
+    "Symbol": "$"
+  },
+  {
+    "Country_Name": "Bahrain",
+    "Currency": "BHD",
+    "Currency_Name": "Bahraini Dinar",
+    "Symbol": ".د.ب"
+  },
+  {
+    "Country_Name": "Bangladesh",
+    "Currency": "BDT",
+    "Currency_Name": "Bangladeshi Taka",
+    "Symbol": "৳"
+  },
+  {
+    "Country_Name": "Barbados",
+    "Currency": "BBD",
+    "Currency_Name": "Barbadian Dollar",
+    "Symbol": "$"
+  },
+  {
+    "Country_Name": "Belarus",
+    "Currency": "BYN",
+    "Currency_Name": "Belarusian Ruble",
+    "Symbol": "Br"
+  },
+  {
+    "Country_Name": "Belgium",
+    "Currency": "EUR",
+    "Currency_Name": "Euro",
+    "Symbol": "€"
+  },
+  {
+    "Country_Name": "Belize",
+    "Currency": "BZD",
+    "Currency_Name": "Belize Dollar",
+    "Symbol": "BZ$"
+  },
+  {
+    "Country_Name": "Benin",
+    "Currency": "XOF",
+    "Currency_Name": "West African CFA Franc",
+    "Symbol": "CFA"
+  },
+  {
+    "Country_Name": "Bhutan",
+    "Currency": "BTN",
+    "Currency_Name": "Bhutanese Ngultrum",
+    "Symbol": "Nu."
+  },
+  {
+    "Country_Name": "Bolivia",
+    "Currency": "BOB",
+    "Currency_Name": "Bolivian Boliviano",
+    "Symbol": "Bs."
+  },
+  {
+    "Country_Name": "Bosnia and Herzegovina",
+    "Currency": "BAM",
+    "Currency_Name": "Convertible Mark",
+    "Symbol": "KM"
+  },
+  {
+    "Country_Name": "Botswana",
+    "Currency": "BWP",
+    "Currency_Name": "Botswana Pula",
+    "Symbol": "P"
+  },
+  {
+    "Country_Name": "Brazil",
+    "Currency": "BRL",
+    "Currency_Name": "Brazilian Real",
+    "Symbol": "R$"
+  },
+  {
+    "Country_Name": "Brunei",
+    "Currency": "BND",
+    "Currency_Name": "Brunei Dollar",
+    "Symbol": "$"
+  },
+  {
+    "Country_Name": "Bulgaria",
+    "Currency": "BGN",
+    "Currency_Name": "Bulgarian Lev",
+    "Symbol": "лв"
+  },
+  {
+    "Country_Name": "Cambodia",
+    "Currency": "KHR",
+    "Currency_Name": "Cambodian Riel",
+    "Symbol": "៛"
+  },
+  {
+    "Country_Name": "Cameroon",
+    "Currency": "XAF",
+    "Currency_Name": "Central African CFA Franc",
+    "Symbol": "FCFA"
+  },
+  {
+    "Country_Name": "Canada",
+    "Currency": "CAD",
+    "Currency_Name": "Canadian Dollar",
+    "Symbol": "C$"
+  },
+  {
+    "Country_Name": "China",
+    "Currency": "CNY",
+    "Currency_Name": "Chinese Yuan",
+    "Symbol": "¥"
+  },
+  {
+    "Country_Name": "Croatia",
+    "Currency": "EUR",
+    "Currency_Name": "Euro",
+    "Symbol": "€"
+  },
+  {
+    "Country_Name": "Czech Republic",
+    "Currency": "CZK",
+    "Currency_Name": "Czech Koruna",
+    "Symbol": "Kč"
+  },
+  {
+    "Country_Name": "Denmark",
+    "Currency": "DKK",
+    "Currency_Name": "Danish Krone",
+    "Symbol": "kr"
+  },
+  {
+    "Country_Name": "Egypt",
+    "Currency": "EGP",
+    "Currency_Name": "Egyptian Pound",
+    "Symbol": "E£"
+  },
+  {
+    "Country_Name": "Finland",
+    "Currency": "EUR",
+    "Currency_Name": "Euro",
+    "Symbol": "€"
+  },
+  {
+    "Country_Name": "France",
+    "Currency": "EUR",
+    "Currency_Name": "Euro",
+    "Symbol": "€"
+  },
+  {
+    "Country_Name": "Germany",
+    "Currency": "EUR",
+    "Currency_Name": "Euro",
+    "Symbol": "€"
+  },
+  {
+    "Country_Name": "Hong Kong",
+    "Currency": "HKD",
+    "Currency_Name": "Hong Kong Dollar",
+    "Symbol": "HK$"
+  },
+  {
+    "Country_Name": "Hungary",
+    "Currency": "HUF",
+    "Currency_Name": "Hungarian Forint",
+    "Symbol": "Ft"
+  },
+  {
+    "Country_Name": "Iceland",
+    "Currency": "ISK",
+    "Currency_Name": "Icelandic Krona",
+    "Symbol": "kr"
+  },
+  {
+    "Country_Name": "India",
+    "Currency": "INR",
+    "Currency_Name": "Indian Rupee",
+    "Symbol": "₹"
+  },
+  {
+    "Country_Name": "Indonesia",
+    "Currency": "IDR",
+    "Currency_Name": "Indonesian Rupiah",
+    "Symbol": "Rp"
+  },
+  {
+    "Country_Name": "Iran",
+    "Currency": "IRR",
+    "Currency_Name": "Iranian Rial",
+    "Symbol": "﷼"
+  },
+  {
+    "Country_Name": "Iraq",
+    "Currency": "IQD",
+    "Currency_Name": "Iraqi Dinar",
+    "Symbol": "ع.د"
+  },
+  {
+    "Country_Name": "Israel",
+    "Currency": "ILS",
+    "Currency_Name": "Israeli New Shekel",
+    "Symbol": "₪"
+  },
+  {
+    "Country_Name": "Italy",
+    "Currency": "EUR",
+    "Currency_Name": "Euro",
+    "Symbol": "€"
+  },
+  {
+    "Country_Name": "Japan",
+    "Currency": "JPY",
+    "Currency_Name": "Japanese Yen",
+    "Symbol": "¥"
+  },
+  {
+    "Country_Name": "Kenya",
+    "Currency": "KES",
+    "Currency_Name": "Kenyan Shilling",
+    "Symbol": "KSh"
+  },
+  {
+    "Country_Name": "Malaysia",
+    "Currency": "MYR",
+    "Currency_Name": "Malaysian Ringgit",
+    "Symbol": "RM"
+  },
+  {
+    "Country_Name": "Mexico",
+    "Currency": "MXN",
+    "Currency_Name": "Mexican Peso",
+    "Symbol": "$"
+  },
+  {
+    "Country_Name": "Nepal",
+    "Currency": "NPR",
+    "Currency_Name": "Nepalese Rupee",
+    "Symbol": "रू"
+  },
+  {
+    "Country_Name": "Netherlands",
+    "Currency": "EUR",
+    "Currency_Name": "Euro",
+    "Symbol": "€"
+  },
+  {
+    "Country_Name": "New Zealand",
+    "Currency": "NZD",
+    "Currency_Name": "New Zealand Dollar",
+    "Symbol": "NZ$"
+  },
+  {
+    "Country_Name": "Nigeria",
+    "Currency": "NGN",
+    "Currency_Name": "Nigerian Naira",
+    "Symbol": "₦"
+  },
+  {
+    "Country_Name": "Norway",
+    "Currency": "NOK",
+    "Currency_Name": "Norwegian Krone",
+    "Symbol": "kr"
+  },
+  {
+    "Country_Name": "Pakistan",
+    "Currency": "PKR",
+    "Currency_Name": "Pakistani Rupee",
+    "Symbol": "₨"
+  },
+  {
+    "Country_Name": "Philippines",
+    "Currency": "PHP",
+    "Currency_Name": "Philippine Peso",
+    "Symbol": "₱"
+  },
+  {
+    "Country_Name": "Poland",
+    "Currency": "PLN",
+    "Currency_Name": "Polish Zloty",
+    "Symbol": "zł"
+  },
+  {
+    "Country_Name": "Portugal",
+    "Currency": "EUR",
+    "Currency_Name": "Euro",
+    "Symbol": "€"
+  },
+  {
+    "Country_Name": "Qatar",
+    "Currency": "QAR",
+    "Currency_Name": "Qatari Riyal",
+    "Symbol": "﷼"
+  },
+  {
+    "Country_Name": "Romania",
+    "Currency": "RON",
+    "Currency_Name": "Romanian Leu",
+    "Symbol": "lei"
+  },
+  {
+    "Country_Name": "Russia",
+    "Currency": "RUB",
+    "Currency_Name": "Russian Ruble",
+    "Symbol": "₽"
+  },
+  {
+    "Country_Name": "Saudi Arabia",
+    "Currency": "SAR",
+    "Currency_Name": "Saudi Riyal",
+    "Symbol": "﷼"
+  },
+  {
+    "Country_Name": "Singapore",
+    "Currency": "SGD",
+    "Currency_Name": "Singapore Dollar",
+    "Symbol": "S$"
+  },
+  {
+    "Country_Name": "South Africa",
+    "Currency": "ZAR",
+    "Currency_Name": "South African Rand",
+    "Symbol": "R"
+  },
+  {
+    "Country_Name": "South Korea",
+    "Currency": "KRW",
+    "Currency_Name": "South Korean Won",
+    "Symbol": "₩"
+  },
+  {
+    "Country_Name": "Spain",
+    "Currency": "EUR",
+    "Currency_Name": "Euro",
+    "Symbol": "€"
+  },
+  {
+    "Country_Name": "Sri Lanka",
+    "Currency": "LKR",
+    "Currency_Name": "Sri Lankan Rupee",
+    "Symbol": "Rs"
+  },
+  {
+    "Country_Name": "Sweden",
+    "Currency": "SEK",
+    "Currency_Name": "Swedish Krona",
+    "Symbol": "kr"
+  },
+  {
+    "Country_Name": "Switzerland",
+    "Currency": "CHF",
+    "Currency_Name": "Swiss Franc",
+    "Symbol": "CHF"
+  },
+  {
+    "Country_Name": "Thailand",
+    "Currency": "THB",
+    "Currency_Name": "Thai Baht",
+    "Symbol": "฿"
+  },
+  {
+    "Country_Name": "Turkey",
+    "Currency": "TRY",
+    "Currency_Name": "Turkish Lira",
+    "Symbol": "₺"
+  },
+  {
+    "Country_Name": "Ukraine",
+    "Currency": "UAH",
+    "Currency_Name": "Ukrainian Hryvnia",
+    "Symbol": "₴"
+  },
+  {
+    "Country_Name": "United Arab Emirates",
+    "Currency": "AED",
+    "Currency_Name": "UAE Dirham",
+    "Symbol": "د.إ"
+  },
+  {
+    "Country_Name": "United Kingdom",
+    "Currency": "GBP",
+    "Currency_Name": "British Pound Sterling",
+    "Symbol": "£"
+  },
+  {
+    "Country_Name": "United States",
+    "Currency": "USD",
+    "Currency_Name": "United States Dollar",
+    "Symbol": "$"
+  },
+  {
+    "Country_Name": "Vietnam",
+    "Currency": "VND",
+    "Currency_Name": "Vietnamese Dong",
+    "Symbol": "₫"
+  },
+  {
+    "Country_Name": "Zimbabwe",
+    "Currency": "ZWL",
+    "Currency_Name": "Zimbabwean Dollar",
+    "Symbol": "Z$"
+  }
+]
+
+

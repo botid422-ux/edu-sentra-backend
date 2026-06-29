@@ -1,0 +1,34 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+appsettings.json
+
+# Build results
+bin/
+obj/
+
+# Logs
+Logs/
+*.log
+
+# Rider/IDE files
+.idea/
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Graphify output
+graphify-out/
+wwwroot/swagger-ui/graphify-out/
+
+# Uploaded files
+wwwroot/uploads/
+
+# Other
+.graphify_python
+.graphify_semantic_targets.json
+obj/

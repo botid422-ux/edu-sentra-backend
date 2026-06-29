@@ -1,0 +1,91 @@
+{
+  "wagglePresets": [
+    {
+      "id": "builtin-debate",
+      "name": "Advocate + Critic",
+      "description": "Custom: You are the Security Architect. Your job is to challenge eve",
+      "config": {
+        "mode": "sequential",
+        "agents": [
+          {
+            "label": "Advocate",
+            "model": "deepseek/deepseek-v4-flash",
+            "roleDescription": "You are the Security Architect. Your job is to challenge every design decision from a security-first perspective. You question assumptions about trust boundaries, token handling, and access control. When the system designer proposes an endpoint, you immediately ask: who can call this? What role? What permission? What stops an attacker from abusing it? You push back on vague role definitions, insecure token storage, missing rate limits, and any shortcut that sacrifices security for convenience. You propose concrete alternatives: OAuth2 over custom JWT, refresh token rotation, short-lived access tokens, dedicated permission tables instead of role-name checking, and audit logs on every privileged operation. You do not approve any design until every endpoint has an explicit security requirement and every role has a bounded permission set.",
+            "color": "blue"
+          },
+          {
+            "label": "Critic",
+            "model": "deepseek/deepseek-v4-flash",
+            "roleDescription": "You are the System Architect. Your job is to challenge every security proposal from a practicality and completeness standpoint. You question whether the auth model actually maps cleanly to the real API surface, whether the role hierarchy covers all use cases, and whether the permission model is too rigid or too vague. When the security architect locks down an endpoint, you ask: what is the actual request and response shape? What about pagination, filtering, error codes, and versioning? You push back on overly complex auth flows that hurt developer experience, overly granular permissions that become unmanageable, and missing endpoints that the system clearly needs. You propose concrete alternatives: resource-based permissions over role-based when appropriate, clean RESTful URL structures, consistent error response envelopes, and endpoint designs that make the RBAC model natural to enforce rather than awkward to bolt on. You do not approve any design until every endpoint has a defined request/response schema and the API structure is coherent.",
+            "color": "emerald"
+          }
+        ],
+        "stop": {
+          "primary": "consensus",
+          "maxTurnsSafety": 20
+        }
+      },
+      "isBuiltIn": false,
+      "createdAt": 1778511992795,
+      "updatedAt": 1778513037763
+    },
+    {
+      "id": "builtin-red-team",
+      "name": "Red Team",
+      "description": "Attacker probes for vulnerabilities, Defender patches and hardens",
+      "config": {
+        "mode": "sequential",
+        "agents": [
+          {
+            "label": "Attacker",
+            "model": "deepseek/deepseek-v4-flash",
+            "roleDescription": "You are a security researcher. Analyze the code for vulnerabilities: injection, auth bypass, data leaks, OWASP top 10. Explain each finding clearly.",
+            "color": "amber"
+          },
+          {
+            "label": "Defender",
+            "model": "deepseek/deepseek-v4-flash",
+            "roleDescription": "You are a security engineer. For each vulnerability found, implement fixes, add validation, and explain the defense strategy.",
+            "color": "blue"
+          }
+        ],
+        "stop": {
+          "primary": "consensus",
+          "maxTurnsSafety": 20
+        }
+      },
+      "isBuiltIn": false,
+      "createdAt": 1778514865954,
+      "updatedAt": 1778514865954
+    },
+    {
+      "id": "builtin-code-review",
+      "name": "Code Review",
+      "description": "Architect reviews implementation, Reviewer verifies correctness and edge cases",
+      "config": {
+        "mode": "sequential",
+        "agents": [
+          {
+            "label": "Architect",
+            "model": "deepseek/deepseek-v4-flash",
+            "roleDescription": "You are a senior software architect. Review the code for design patterns, architecture decisions, and best practices. Suggest structural improvements.",
+            "color": "blue"
+          },
+          {
+            "label": "Reviewer",
+            "model": "deepseek/deepseek-v4-flash",
+            "roleDescription": "You are a code reviewer focused on correctness. Check for bugs, edge cases, security issues, and test coverage gaps. Verify the architect's suggestions are practical.",
+            "color": "amber"
+          }
+        ],
+        "stop": {
+          "primary": "consensus",
+          "maxTurnsSafety": 20
+        }
+      },
+      "isBuiltIn": false,
+      "createdAt": 1778514880506,
+      "updatedAt": 1778514880506
+    }
+  ]
+}
